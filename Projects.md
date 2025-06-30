@@ -19,3 +19,13 @@ using ModelContextProtocolServer.Stdio;
 
 await StdioServer.RunAsync(args);
 ```
+
+## 3. ModelContextProtocolServer.Hybrid
+Common framework for building a Sse _OR_ Stdio MCP server.
+
+### Usage
+``` csharp
+using ModelContextProtocolServer.Hybrid;
+
+await StdioServer.RunAsync(args);
+```
